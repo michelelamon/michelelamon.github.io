@@ -25,7 +25,7 @@
     "href": "cv.html#selected-publications",
     "title": "Curriculum Vitae",
     "section": "Selected Publications",
-    "text": "Selected Publications\n\nPardini, S., Gios, L., Dianti, M., Genovese, A., Lamon, M., Marcon, J., Forti, S., & Mayora-Ibarra, O. (2025). Exploring customised virtual environments in patients with cognitive decline and responsive behaviours: protocol for a proof-of-concept and feasibility study in a long-term care facility (iEMBRACE). BMJ Open, 15(12), e098051. DOI: 10.1136/bmjopen-2024-098051\n\nSee the full details on the Publications page or on ORCID."
+    "text": "Selected Publications\n\nCalcagno, R., Pardini, S., Dianti, M., Lamon, M., Salvadori, E., & Mayora, O. (2026). Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli. 2026 IEEE Smart World Congress (SWC), Rende, Italy, pp. 1121–1122. DOI: 10.1109/SWC69865.2026.11763857\nPardini, S., Gios, L., Dianti, M., Genovese, A., Lamon, M., Marcon, J., Forti, S., & Mayora-Ibarra, O. (2025). Exploring customised virtual environments in patients with cognitive decline and responsive behaviours: protocol for a proof-of-concept and feasibility study in a long-term care facility (iEMBRACE). BMJ Open, 15(12), e098051. DOI: 10.1136/bmjopen-2024-098051\n\nSee the full details on the Publications page or on ORCID."
   },
   {
     "objectID": "cv.html#skills",
@@ -67,7 +67,7 @@
     "href": "index.html#recent-news",
     "title": "Michele Lamon",
     "section": "Recent News",
-    "text": "Recent News\n\n2026 — Enrolled in the PhD programme in Computer Science at the University of Milano-Bicocca, focusing on VR, AI, sensors, HCI, and serious games for mental healthcare.\nMarch 2026 — Graduated with a Master’s degree in Computer Science (110/110 cum laude) from the University of Trento, defending the thesis “Towards shape-aware heart rate estimation”.\nDecember 2025 — Co-authored the study protocol for iEMBRACE in BMJ Open (10.1136/bmjopen-2024-098051), investigating customised VR environments for patients with cognitive decline."
+    "text": "Recent News\n\n2026 — Co-authored “Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli” at 2026 IEEE Smart World Congress (SWC) (10.1109/SWC69865.2026.11763857).\n2026 — Enrolled in the PhD programme in Computer Science at the University of Milano-Bicocca, focusing on VR, AI, sensors, HCI, and serious games for mental healthcare.\nMarch 2026 — Graduated with a Master’s degree in Computer Science (110/110 cum laude) from the University of Trento, defending the thesis “Towards shape-aware heart rate estimation”.\nDecember 2025 — Co-authored the study protocol for iEMBRACE in BMJ Open (10.1136/bmjopen-2024-098051), investigating customised VR environments for patients with cognitive decline."
   },
   {
     "objectID": "index.html#explore",
@@ -215,6 +215,13 @@
     "title": "Publications",
     "section": "",
     "text": "My publication record is also indexed on ORCID (0009-0001-5500-6595)."
+  },
+  {
+    "objectID": "publications.html#conference-papers",
+    "href": "publications.html#conference-papers",
+    "title": "Publications",
+    "section": "Conference Papers",
+    "text": "Conference Papers\n\n  Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli\n  Riccardo Calcagno, Susanna Pardini, Marco Dianti, Michele Lamon, Elio Salvadori, Oscar Mayora\n  2026 IEEE Smart World Congress (SWC), Rende, Italy, 2026, pp. 1121–1122\n  \n    Short paper presented at the 2026 IEEE Smart World Congress exploring biofeedback-driven exposure treatments in Virtual Reality using generative AI stimuli.\n  \n  \n    DOI: 10.1109/SWC69865.2026.11763857\n  \n  \n    BibTeX\n@inproceedings{calcagno2026biofeedback,\n  author    = {Calcagno, Riccardo and Pardini, Susanna and Dianti, Marco and Lamon, Michele and Salvadori, Elio and Mayora, Oscar},\n  title     = {Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli},\n  booktitle = {2026 IEEE Smart World Congress (SWC)},\n  year      = {2026},\n  pages     = {1121--1122},\n  address   = {Rende, Italy},\n  doi       = {10.1109/SWC69865.2026.11763857},\n  keywords  = {Monitoring;Indexes;Indexing;Printing;Virtuality;Exposure Therapy;Generative AI}\n}"
   },
   {
     "objectID": "publications.html#peer-reviewed-journal-articles",
