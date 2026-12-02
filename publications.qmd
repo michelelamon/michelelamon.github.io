@@ -6,6 +6,35 @@ My publication record is also indexed on [ORCID (`0009-0001-5500-6595`)](https:/
 
 <!-- Note: references.bib is maintained in the repository so Quarto's automatic {#refs} rendering can be enabled as the publication list grows. -->
 
+## Conference Papers
+
+```{=html}
+<div class="pub-card">
+  <div class="pub-title">Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli</div>
+  <div class="pub-authors">Riccardo Calcagno, Susanna Pardini, Marco Dianti, <strong>Michele Lamon</strong>, Elio Salvadori, Oscar Mayora</div>
+  <div class="pub-venue">2026 IEEE Smart World Congress (SWC), Rende, Italy, 2026, pp. 1121–1122</div>
+  <div class="pub-summary">
+    Short paper presented at the 2026 IEEE Smart World Congress exploring biofeedback-driven exposure treatments in Virtual Reality using generative AI stimuli.
+  </div>
+  <div class="pub-links">
+    <a class="btn btn-sm btn-outline-primary" href="https://doi.org/10.1109/SWC69865.2026.11763857" target="_blank" rel="noopener">DOI: 10.1109/SWC69865.2026.11763857</a>
+  </div>
+  <details>
+    <summary>BibTeX</summary>
+<pre class="pub-bibtex"><code>@inproceedings{calcagno2026biofeedback,
+  author    = {Calcagno, Riccardo and Pardini, Susanna and Dianti, Marco and Lamon, Michele and Salvadori, Elio and Mayora, Oscar},
+  title     = {Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli},
+  booktitle = {2026 IEEE Smart World Congress (SWC)},
+  year      = {2026},
+  pages     = {1121--1122},
+  address   = {Rende, Italy},
+  doi       = {10.1109/SWC69865.2026.11763857},
+  keywords  = {Monitoring;Indexes;Indexing;Printing;Virtuality;Exposure Therapy;Generative AI}
+}</code></pre>
+  </details>
+</div>
+```
+
 ## Peer-Reviewed Journal Articles
 
 ```{=html}

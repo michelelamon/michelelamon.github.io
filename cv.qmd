@@ -119,6 +119,7 @@ title: "Curriculum Vitae"
 
 ## Selected Publications
 
+- Calcagno, R., Pardini, S., Dianti, M., **Lamon, M.**, Salvadori, E., & Mayora, O. (2026). Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli. *2026 IEEE Smart World Congress (SWC)*, Rende, Italy, pp. 1121–1122. [DOI: 10.1109/SWC69865.2026.11763857](https://doi.org/10.1109/SWC69865.2026.11763857)
 - Pardini, S., Gios, L., Dianti, M., Genovese, A., **Lamon, M.**, Marcon, J., Forti, S., & Mayora-Ibarra, O. (2025). Exploring customised virtual environments in patients with cognitive decline and responsive behaviours: protocol for a proof-of-concept and feasibility study in a long-term care facility (iEMBRACE). *BMJ Open*, 15(12), e098051. [DOI: 10.1136/bmjopen-2024-098051](https://doi.org/10.1136/bmjopen-2024-098051)
 
 See the full details on the [Publications](publications.qmd) page or on [ORCID](https://orcid.org/0009-0001-5500-6595).

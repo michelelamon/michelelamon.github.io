@@ -48,6 +48,7 @@ toc: false
 
 ## Recent News
 
+- **2026** — Co-authored *"Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli"* at **2026 IEEE Smart World Congress (SWC)** ([10.1109/SWC69865.2026.11763857](https://doi.org/10.1109/SWC69865.2026.11763857)).
 - **2026** — Enrolled in the **PhD programme in Computer Science** at the **University of Milano-Bicocca**, focusing on VR, AI, sensors, HCI, and serious games for mental healthcare.
 - **March 2026** — Graduated with a **Master's degree in Computer Science** (*110/110 cum laude*) from the **University of Trento**, defending the thesis *"Towards shape-aware heart rate estimation"*.
 - **December 2025** — Co-authored the study protocol for **iEMBRACE** in *BMJ Open* ([10.1136/bmjopen-2024-098051](https://doi.org/10.1136/bmjopen-2024-098051)), investigating customised VR environments for patients with cognitive decline.
