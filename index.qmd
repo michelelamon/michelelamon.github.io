@@ -48,6 +48,7 @@ toc: false
 
 ## Recent News
 
+- **December 2026** — Presented the first-author paper *"CardioShape: A Multimodal Dataset for Linking 3D Body Shape, Exercise Movement, and Cardiovascular Response"* at **IEEE STAR 2026** in Rovereto, Italy *(proceedings forthcoming)*.
 - **2026** — Co-authored *"Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli"* at **2026 IEEE Smart World Congress (SWC)** ([10.1109/SWC69865.2026.11763857](https://doi.org/10.1109/SWC69865.2026.11763857)).
 - **2026** — Enrolled in the **PhD programme in Computer Science** at the **University of Milano-Bicocca**, focusing on VR, AI, sensors, HCI, and serious games for mental healthcare.
 - **March 2026** — Graduated with a **Master's degree in Computer Science** (*110/110 cum laude*) from the **University of Trento**, defending the thesis *"Towards shape-aware heart rate estimation"*.

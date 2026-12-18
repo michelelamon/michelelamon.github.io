@@ -119,6 +119,7 @@ title: "Curriculum Vitae"
 
 ## Selected Publications
 
+- **Lamon, M.**, Martinelli, G., Bisagno, N., & Conci, N. (2026). CardioShape: A Multimodal Dataset for Linking 3D Body Shape, Exercise Movement, and Cardiovascular Response. *5th IEEE International Workshop on Sport Technology and Research (IEEE STAR 2026)*, Rovereto, Italy *(presented; proceedings forthcoming)*.
 - Calcagno, R., Pardini, S., Dianti, M., **Lamon, M.**, Salvadori, E., & Mayora, O. (2026). Biofeedback-Driven Exposure Treatments in Virtual Reality with AI-Generated Stimuli. *2026 IEEE Smart World Congress (SWC)*, Rende, Italy, pp. 1121–1122. [DOI: 10.1109/SWC69865.2026.11763857](https://doi.org/10.1109/SWC69865.2026.11763857)
 - Pardini, S., Gios, L., Dianti, M., Genovese, A., **Lamon, M.**, Marcon, J., Forti, S., & Mayora-Ibarra, O. (2025). Exploring customised virtual environments in patients with cognitive decline and responsive behaviours: protocol for a proof-of-concept and feasibility study in a long-term care facility (iEMBRACE). *BMJ Open*, 15(12), e098051. [DOI: 10.1136/bmjopen-2024-098051](https://doi.org/10.1136/bmjopen-2024-098051)
 

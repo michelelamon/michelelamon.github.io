@@ -14,3 +14,7 @@ Completed as my **Master's Thesis in Computer Science** at the **University of T
 
 - Investigates **shape-aware methods for heart rate estimation**, bridging signal processing, geometric/morphological representations, and data-driven modelling.
 - Forms part of my broader technical background in integrating **physiological sensors** and **AI-based tools** for health-oriented interactive systems.
+
+## Related Publication
+
+- **Lamon, M.**, Martinelli, G., Bisagno, N., & Conci, N. (2026). *CardioShape: A Multimodal Dataset for Linking 3D Body Shape, Exercise Movement, and Cardiovascular Response*. 5th IEEE International Workshop on Sport Technology and Research (IEEE STAR 2026), Rovereto, Italy *(presented; proceedings forthcoming)*.
